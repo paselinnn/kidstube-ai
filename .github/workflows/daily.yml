@@ -30,3 +30,4 @@ jobs:
         with:
           name: generated-videos
           path: output/*.mp4
+# iphone設定確認
